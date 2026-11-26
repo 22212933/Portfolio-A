@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Member Registration Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="page1.html">Home (Page 1)</a></li>
+                <li><a href="page2.html">About Me (Page 2)</a></li>
+                <li><a href="page3.html">Markup Guide (Page 3)</a></li>
+                <li><a href="page4.html">Register (Page 4)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Create Your Account</h2>
+        <p>Complete the registration form below to become a member.</p>
+
+        <form action="#" method="post">
+
+            <!-- FIELDSET 1: PERSONAL DETAILS -->
+            <fieldset>
+                <legend>1. Personal Details</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="0412345678"
+                       pattern="[0-9]{10}"
+                       title="Please enter exactly 10 digits"
+                       required>
+
+                <small>Enter your phone number using 10 digits, without spaces.</small>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select your gender</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                    <option value="prefer-not-to-say">Prefer not to say</option>
+                </select>
+
+            </fieldset>
+
+            <br>
+
+            <!-- FIELDSET 2: ACCOUNT AND PLAN -->
+            <fieldset>
+                <legend>2. Account &amp; Plan</legend>
+
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username"
+                       placeholder="Choose a username" required>
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       minlength="8"
+                       placeholder="Minimum 8 characters" required>
+
+                <small>Your password must contain at least 8 characters.</small>
+                <br><br>
+
+                <p>Choose your Membership Plan:</p>
+
+                <input type="radio" id="free" name="membership"
+                       value="free" required>
+                <label for="free">Free</label>
+                <br>
+
+                <input type="radio" id="pro" name="membership"
+                       value="pro">
+                <label for="pro">Pro</label>
+                <br>
+
+                <input type="radio" id="enterprise" name="membership"
+                       value="enterprise">
+                <label for="enterprise">Enterprise</label>
+                <br><br>
+
+                <label for="experience">Coding Experience:</label>
+                <input type="range" id="experience" name="experience"
+                       min="0" max="10" value="5">
+
+                <small>Move the slider from 0 (Beginner) to 10 (Expert).</small>
+
+            </fieldset>
+
+            <br>
+
+            <!-- FIELDSET 3: PREFERENCES AND TERMS -->
+            <fieldset>
+                <legend>3. Preferences &amp; Terms</legend>
+
+                <label for="role">What best describes your role?</label>
+                <select id="role" name="role" required>
+                    <option value="">Select your role</option>
+                    <option value="student">Full-Time Student</option>
+                    <option value="frontend">Frontend Developer</option>
+                    <option value="fullstack">Full-stack Engineer</option>
+                    <option value="uiux">UI/UX Designer</option>
+                    <option value="professional">Other Professional</option>
+                </select>
+                <br><br>
+
+                <p>Would you like to receive our newsletter?</p>
+
+                <input type="checkbox" id="newsletter" name="newsletter"
+                       value="yes">
+                <label for="newsletter">Yes, I would like to receive updates.</label>
+                <br>
+
+                <input type="checkbox" id="offers" name="offers"
+                       value="yes">
+                <label for="offers">I would like to receive special offers.</label>
+                <br><br>
+
+                <label for="bio">Tell us a little about yourself:</label>
+                <br>
+                <textarea id="bio" name="bio" rows="5" cols="40"
+                          placeholder="Write a short introduction about yourself..."></textarea>
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms"
+                       value="accepted" required>
+                <label for="terms">I agree to the Terms of Service.</label>
+
+                <small>You must agree to the Terms of Service to register.</small>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Create Account</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+        <section>
+            <h2>Data Protection &amp; Privacy Notice</h2>
+
+            <p>
+                Your personal information will be collected only for
+                registration and account management purposes. We will
+                take reasonable steps to protect your information and
+                will not share it with unauthorised parties.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Web Project. Page 4 of 4.</p>
+    </footer>
+
+</body>
+</html>

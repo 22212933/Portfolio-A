@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markup Guide - Semantic HTML5</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>HTML5 Semantic Markup & Architecture Reference Guide</h1>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <ul>
+                <li><a href="page1.html">Home (Page 1)</a></li>
+                <li><a href="page2.html">About Me (Page 2)</a></li>
+                <li><a href="page3.html">Markup Guide (Page 3)</a></li>
+                <li><a href="page4.html">Register (Page 4)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section>
+            <h2>Introduction to Semantic HTML Architecture</h2>
+
+            <p>
+                Semantic HTML refers to the practice of writing markup
+                that conveys the structural meaning and intent of web
+                content rather than its aesthetic appearance. Using
+                accurate HTML5 tags ensures that browsers, search
+                engine crawlers, and screen readers can parse page
+                content correctly.
+            </p>
+
+            <p>
+                When you use semantic tags like article, section,
+                and header, you create a structured Document Object
+                Model (DOM) tree that enhances page navigation,
+                search engine ranking (SEO), and screen reader
+                accessibility without requiring heavy JavaScript
+                logic.
+            </p>
+        </section>
+
+
+        <!-- PART 1: WEB GLOSSARY -->
+        <section>
+            <h2>Core Web Development Glossary</h2>
+
+            <dl>
+
+                <dt>1. DOM (Document Object Model)</dt>
+                <dd>
+                    A platform- and language-neutral interface that
+                    treats an XML or HTML document as a tree structure
+                    wherein each node is an object representing a part
+                    of the document. The DOM allows scripts to
+                    dynamically update content, structure, and style.
+                </dd>
+
+                <dt>2. Semantic HTML5</dt>
+                <dd>
+                    The practice of using tags that accurately describe
+                    the purpose of the enclosed content (e.g., nav for
+                    navigation menus, main for primary content, and
+                    article for self-contained entries).
+                </dd>
+
+                <dt>3. Accessibility & WAI-ARIA (a11y)</dt>
+                <dd>
+                    Accessible Rich Internet Applications (ARIA) is
+                    a suite of attributes that define ways to make
+                    web content and applications more accessible to
+                    people with disabilities, specifically
+                    supplementing HTML where native semantics are
+                    insufficient.
+                </dd>
+
+                <dt>4. Progressive Enhancement</dt>
+                <dd>
+                    A design strategy that emphasizes core webpage
+                    content first, allowing everyone to access basic
+                    content and functionality, while delivering an
+                    enhanced experience to users with advanced
+                    browser capabilities or faster connectivity.
+                </dd>
+
+            </dl>
+        </section>
+
+
+        <!-- PART 2: HTML5 BOILERPLATE -->
+        <section>
+            <h2>HTML5 Document Template Code Example</h2>
+
+            <p>
+                The code block illustrates a valid, accessible HTML5
+                document boilerplate containing metadata, structural
+                sections, and fallback elements:
+            </p>
+
+            <pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport"
+          content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My Accessible Webpage&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;a href="#main-content"&gt;Skip to content&lt;/a&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+    &lt;/header&gt;
+
+    &lt;main id="main-content"&gt;
+        &lt;article&gt;
+            &lt;h2&gt;About This Page&lt;/h2&gt;
+            &lt;p&gt;This is an example of an HTML5 document.&lt;/p&gt;
+        &lt;/article&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2026 My Website&lt;/p&gt;
+    &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+            </code></pre>
+        </section>
+
+
+        <!-- PART 3: INTERACTIVE BEST PRACTICES -->
+        <section>
+            <h2>Interactive Best-Practices Reference</h2>
+
+            <!-- ACCORDION 1 -->
+            <details>
+                <summary>1. HTML Markup Structure & Nesting Guidelines</summary>
+
+                <p>
+                    Always ensure tags are closed properly and nested
+                    logically without visual overlapping. Never place
+                    block-level elements (such as div or p) inside
+                    inline elements like span or a. Maintain lowercase
+                    tag names for consistency across build tools.
+                </p>
+            </details>
+
+            <!-- ACCORDION 2 -->
+            <details>
+                <summary>2. Image Accessibility & Text Alternatives</summary>
+
+                <p>
+                    Every non-decorative img element must include a
+                    descriptive alt attribute explaining the visual
+                    content. Decorative images should use empty string
+                    attributes (alt="") to instruct screen readers
+                    to bypass them silently.
+                </p>
+            </details>
+
+            <!-- ACCORDION 3 -->
+            <details>
+                <summary>3. Table Structuring Standards</summary>
+
+                <p>
+                    Avoid using HTML tables for page layouts. Reserve
+                    table elements strictly for tabular data, and
+                    always include explicit header cells (th) with
+                    scope="col" or scope="row" attributes to facilitate
+                    assistive device navigation.
+                </p>
+            </details>
+
+        </section>
+
+
+        <!-- PART 4: SEMANTIC ELEMENT COMPARISON TABLE -->
+        <section>
+            <h2>Semantic Element Comparison Matrix</h2>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th scope="col">Tag Name</th>
+                        <th scope="col">Display Mode</th>
+                        <th scope="col">Primary Function</th>
+                        <th scope="col">Accessibility Role</th>
+                        <th scope="col">HTML5 Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Header</th>
+                        <td>Block</td>
+                        <td>
+                            Contains introductory content, site titles,
+                            branding logos, or global navigation links.
+                        </td>
+                        <td>Banner landmark</td>
+                        <td>Standardized</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Navigation</th>
+                        <td>Block</td>
+                        <td>
+                            Encloses major navigation blocks such as
+                            menus, paginations, and table-of-contents links.
+                        </td>
+                        <td>Navigation landmark</td>
+                        <td>Standardized</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Main</th>
+                        <td>Block</td>
+                        <td>
+                            Encapsulates the dominant, non-repeating
+                            core content unique to the document.
+                        </td>
+                        <td>Main landmark</td>
+                        <td>Standardized</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Article</th>
+                        <td>Block</td>
+                        <td>
+                            Wraps reusable, self-contained compositions
+                            like blog posts, news stories, or forum entries.
+                        </td>
+                        <td>Article landmark</td>
+                        <td>Standardized</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Mark</th>
+                        <td>Inline</td>
+                        <td>
+                            Highlights specific text passages for
+                            reference or contextual relevance.
+                        </td>
+                        <td>Generic inline text</td>
+                        <td>Standardized</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5">
+                            Summary: Semantic tags replace
+                            non-descriptive div containers for
+                            cleaner, native document parsing.
+                        </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Proceed to Task 4: Complete Member Registration Form</p>
+        <p>&copy; 2026 My Web Project. Page 3 of 4.</p>
+    </footer>
+
+</body>
+</html>

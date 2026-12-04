@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <header>
@@ -27,8 +27,7 @@
         <h2>Create Your Account</h2>
         <p>Complete the registration form below to become a member.</p>
 
-        <form action="#" method="post">
-
+<form id="registration-form" action="https://httpbin.org/post" method="post" novalidate>
             <!-- FIELDSET 1: PERSONAL DETAILS -->
             <fieldset>
                 <legend>1. Personal Details</legend>
@@ -89,20 +88,20 @@
 
                 <p>Choose your Membership Plan:</p>
 
-                <input type="radio" id="free" name="membership"
-                       value="free" required>
-                <label for="free">Free</label>
-                <br>
+<input type="radio" id="community" name="tier"
+       value="community" data-monthly="0" checked required>
+<label for="community">Community (Free)</label>
+<br>
 
-                <input type="radio" id="pro" name="membership"
-                       value="pro">
-                <label for="pro">Pro</label>
-                <br>
+<input type="radio" id="pro" name="tier"
+       value="pro" data-monthly="12">
+<label for="pro">Pro</label>
+<br>
 
-                <input type="radio" id="enterprise" name="membership"
-                       value="enterprise">
-                <label for="enterprise">Enterprise</label>
-                <br><br>
+<input type="radio" id="enterprise" name="tier"
+       value="enterprise" data-monthly="49">
+<label for="enterprise">Enterprise</label>
+<br><br>
 
                 <label for="experience">Coding Experience:</label>
                 <input type="range" id="experience" name="experience"
@@ -178,6 +177,6 @@
     <footer>
         <p>&copy; 2026 My Web Project. Page 4 of 4.</p>
     </footer>
-
+<script src="js/form.js"></script>
 </body>
 </html>
